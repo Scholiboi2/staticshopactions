@@ -1,0 +1,13 @@
+name: My First Action
+
+# This tells the robot WHEN to run. "push" means every time you save a change.
+on: [push] 
+
+jobs:
+  test:
+    # This tells GitHub what kind of computer to run your action on
+    runs-on: ubuntu-latest 
+    steps:
+      # Here is the required step with your exact email address!
+      - name: 24f2002027@ds.study.iitm.ac.in
+        run: echo "Hello, world!"
